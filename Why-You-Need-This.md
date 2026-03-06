@@ -4,8 +4,6 @@
 
 **"Someone hardcoded a production IP address somewhere."** — Search for the IP. Every occurrence across every script, every channel, every code template — found in seconds.
 
-**"We're migrating from `channelMap` to `channelProperties`."** — Search for `channelMap.put` and export the results to CSV. Hand the spreadsheet to your team as a migration punch list with channel names, locations, and line numbers.
-
 **"A vendor changed their OID and we need to find every reference."** — Turn on Message Templates and search for `2.16.840.1.113883.3.123`. Hits in both scripts and sample messages, across all channels, in one search.
 
 **"Is anyone using `java.net.URL` instead of our HTTP utility?"** — Regex search for `new\s+URL\(` across all channels and code templates. Find the offenders before they cause connection pool issues in production.
