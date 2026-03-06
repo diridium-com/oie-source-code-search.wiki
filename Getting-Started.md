@@ -12,7 +12,7 @@ Source Code Search can be launched from two locations within OIE Administrator.
 
 If channels are selected in the list, the "Selected Channels Only" checkbox becomes available in the search dialog.
 
-![Channel list task](images/1-channel-list-task.png)
+![Channel list task](images/1.png)
 
 ### From the Channel Editor
 
@@ -21,7 +21,7 @@ If channels are selected in the list, the "Selected Channels Only" checkbox beco
 
 When launched from the channel editor, the search is automatically scoped to the current channel. The Channels checkbox is locked on and "Selected Channels Only" is checked and greyed out.
 
-![Channel editor task](images/2-channel-editor-task.png)
+![Channel editor task](images/2.png)
 
 ## Your First Search
 
@@ -30,7 +30,7 @@ When launched from the channel editor, the search is automatically scoped to the
 3. The plugin first counts matches. If there are more than 5,000, you'll be prompted to continue or refine your query.
 4. Results appear in a tree organized by artifact type, name, and location.
 
-![Search results](images/3-search-results.png)
+![Search results](images/3.png)
 
 ## Understanding the Result Tree
 
