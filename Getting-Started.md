@@ -1,5 +1,7 @@
 # Getting Started
 
+Source Code Search is an OIE plugin — install it through the OIE Administrator Tool like any other plugin and restart the engine.
+
 ## Opening the Search Dialog
 
 Source Code Search can be launched from two locations within OIE Administrator.
