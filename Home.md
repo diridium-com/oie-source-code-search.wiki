@@ -1,6 +1,6 @@
 # OIE Source Code Search
 
-**Version 1.0.0** | **For Open Integration Engine 4.5.2 and Later**
+**Version 1.1.0** | **For Open Integration Engine 4.6.0 and Later**
 
 OIE Source Code Search is a plugin for Open Integration Engine (OIE) that provides grep-like search across all channel scripts, code templates, global scripts, and message templates — directly from the Administrator UI.
 
@@ -28,8 +28,8 @@ In integration environments with hundreds of channels, finding where a specific 
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 1.0.0 |
-| Minimum OIE Version | 4.5.2 |
+| Plugin Version | 1.1.0 |
+| Minimum OIE Version | 4.6.0 |
 | Minimum Java Version | 17 |
 | Maintainer | Diridium Technologies Inc. |
 
