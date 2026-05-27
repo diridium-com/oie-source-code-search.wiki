@@ -36,7 +36,7 @@ Each filter rule and transformer step is searched individually. The result locat
 
 ### Code Templates
 
-When **Code Templates** is checked, the code body of every code template is searched. Results include the library name as a prefix (e.g., `My Library > myUtilityFunction`).
+When **Code Templates** is checked, the code body of every code template is searched. Results are **grouped under their library** in the tree (e.g., **My Library → myUtilityFunction**), so templates with the same name in different libraries stay distinct. Templates that belong to no library are grouped under **(No Library)**.
 
 ### Global Scripts
 

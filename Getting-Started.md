@@ -41,9 +41,23 @@ Results are organized hierarchically:
 | Level | Description |
 |-------|-------------|
 | **Root** | Artifact type — Channels, Code Templates, or Global Scripts |
-| **Name** | Channel name, code template name (prefixed with library name), or global script name |
+| **Name** | Channel name or global script name |
 | **Location** | Script location path, e.g., `Source > Transformer > Step 2 (Mapper): patientId` |
 | **Match** | Line number and matched text. The matching portion is highlighted in yellow. |
+
+**Code Templates** are grouped by their library, so matches nest one level deeper:
+
+```
+Code Templates
+  My Library
+    myUtilityFunction
+      Line 12: ...
+  (No Library)
+    orphanedFunction
+      Line 8: ...
+```
+
+This mirrors how code templates are organized in the editor and keeps same-named functions in different libraries cleanly separated.
 
 The tree expands automatically after each search. Matching text within each result line is highlighted to help you quickly identify the match in context.
 
