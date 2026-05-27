@@ -59,6 +59,10 @@ Code Templates
 
 This mirrors how code templates are organized in the editor and keeps same-named functions in different libraries cleanly separated.
 
+![Code template matches grouped under their library](images/5.png)
+
+Above, a single search spans every artifact type at once. Under **Code Templates**, each match sits beneath the library it belongs to (here, *The Health* and *Library 2*), so you can see at a glance where a template lives.
+
 The tree expands automatically after each search. Matching text within each result line is highlighted to help you quickly identify the match in context.
 
 ---
