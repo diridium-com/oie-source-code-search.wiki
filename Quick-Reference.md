@@ -12,6 +12,7 @@
 | Task | Steps |
 |------|-------|
 | Search all artifacts | Type query, click Search |
+| Find a channel by name | Type the name, click Search (names are searched with their scope) |
 | Search current channel only | Open channel editor, click Source Code Search in task pane |
 | Search selected channels | Select channels in list, click Source Code Search, check "Selected Channels Only" |
 | Search with regex | Check Regex, type pattern, click Search |
@@ -22,10 +23,11 @@
 
 | Scope | What It Searches |
 |-------|-----------------|
-| Channels | Pre/post processing, deploy/undeploy, filter rules, transformer steps, response transformer steps |
-| Code Templates | Code body of all code templates across all libraries |
-| Global Scripts | Global deploy, undeploy, preprocessor, postprocessor |
+| Channels | Channel name and description, pre/post processing, deploy/undeploy, filter rules, transformer steps, response transformer steps |
+| Code Templates | Name, description, and code body of all code templates across all libraries |
+| Global Scripts | Global deploy, undeploy, preprocessor, postprocessor, and their names |
 | Message Templates | Inbound/outbound templates on transformers and response transformers |
+| Connector Properties | Connector configuration as XML: endpoint URLs, hosts, file paths, queue names |
 
 ## Common Search Patterns (Regex Mode)
 

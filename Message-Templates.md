@@ -40,4 +40,4 @@ Results appear under the channel name with location breadcrumbs like `Source > I
 
 ---
 
-[← Regex Tips](Regex-Tips) | [Next: FAQ →](FAQ)
+[← Regex Tips](Regex-Tips) | [Next: Permissions →](Permissions)

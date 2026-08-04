@@ -7,5 +7,6 @@
 - [Exporting Results](Exporting-Results)
 - [Regex Tips](Regex-Tips)
 - [Message Templates](Message-Templates)
+- [Permissions](Permissions)
 - [FAQ](FAQ)
 - [Quick Reference](Quick-Reference)

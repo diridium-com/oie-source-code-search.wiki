@@ -1,6 +1,6 @@
 # OIE Source Code Search
 
-**Version 1.1.0** | **For Open Integration Engine 4.6.0 and Later**
+**Version 1.3.0** | **For Open Integration Engine 4.6.0 and Later**
 
 *Running OIE 4.5.2? Use [v1.0.0](https://github.com/diridium-com/oie-source-code-search/releases/tag/v1.0.0).*
 
@@ -12,7 +12,11 @@ In integration environments with hundreds of channels, finding where a specific 
 
 - **Full-Text Search**: Search across all artifact types in a single query with literal or regular expression matching, case-sensitive or insensitive.
 
-- **Scope Control**: Search Channels, Code Templates, Global Scripts, and Message Templates independently. Each scope can be toggled on or off per search.
+- **Scope Control**: Search Channels, Code Templates, Global Scripts, Message Templates, and Connector Properties independently. Each scope can be toggled on or off per search.
+
+- **Names and Descriptions Included**: Each artifact's name and description are searched alongside its code, so finding a channel or template by name works without a separate option.
+
+- **Permission Aware**: Publishes a "Search Source Code" permission and honors per-role channel restrictions, with filtered results clearly labeled. See [Permissions](Permissions).
 
 - **Channel Scoping**: Search all channels, only channels selected in the channel list, or the current channel when launched from the channel editor.
 
@@ -30,7 +34,7 @@ In integration environments with hundreds of channels, finding where a specific 
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 1.1.0 (4.6.0+) · 1.0.0 (4.5.2) |
+| Plugin Version | 1.3.0 (4.6.0+) · 1.0.0 (4.5.2) |
 | Minimum OIE Version | 4.6.0 |
 | Minimum Java Version | 17 |
 | Maintainer | Diridium Technologies Inc. |

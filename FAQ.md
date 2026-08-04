@@ -72,4 +72,4 @@ A: The plugin uses `java.util.regex`, which is the standard Java regex engine. T
 
 ---
 
-[← Message Templates](Message-Templates) | [Next: Quick Reference →](Quick-Reference)
+[← Permissions](Permissions) | [Next: Quick Reference →](Quick-Reference)
